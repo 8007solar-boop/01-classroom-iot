@@ -1,5 +1,5 @@
 {
-    "name": "01-溫度版",
+    "name": "溫度版",
     "description": "",
     "dependencies": {
         "core": "*",
